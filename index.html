@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Контакти</title>
+</head>
+<body>
+    <h2>Мої контакти</h2>
+    
+    <div>
+        <input id="firstName" placeholder="Ім'я">
+        <input id="lastName" placeholder="Прізвище">
+        <input id="phone" placeholder="Телефон">
+        <input id="email" placeholder="Email">
+        <button onclick="saveContact()">Додати</button>
+        <button onclick="clearForm()">Очистити</button>
+    </div>
+
+    <div>
+        <input id="search" placeholder="Пошук..." onkeyup="showContacts()">
+    </div>
+
+    <div id="contacts"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
